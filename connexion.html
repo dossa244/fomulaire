@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="uft-8">
+        <title>formulires</title>
+        <style>
+            body{
+                background-image: url(ok.jpg);
+                justify-content: center;
+                align-items: center;
+                display: flex;
+                height: 100vh;
+            }
+            form{
+                background-image: url(ok1.jpg);
+                padding: 30px;
+                width: 420px;
+                border-radius: 20px;
+            }
+            form h1{
+                font-size: 30px;
+                text-align: center;
+                color: white;
+                margin-bottom: 20px;
+            }
+            .input-box{
+                width: 100%;
+                position: relative;
+                margin-bottom: 25px;
+            }
+            .input-box input{
+                width: 70%;
+                padding: 10px;
+                border-radius: 25px;
+                background-color: transparent;
+                color: white;
+                border-color: white;
+                padding-right: 20px;
+            }
+            .input-box ::placeholder{
+                color: white;
+            }
+            .remenber-forgot{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                color: white;
+                font-size: 20px;
+            }
+            button{
+                background: transparent;
+                border-radius: 2px;
+                border-color: white;
+                color: white;
+            }
+            .register-link{
+                justify-content: space-between;
+                align-items: center;
+                color: white;
+                font-size: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <form action="" method="post">
+            <h1>Connexion</h1>
+            <div class="input-box">
+                <input type="text" placeholder="nom d'utilisateurs">
+            </div>
+            <br>
+            <div class="input-box">
+                <input type="password" placeholder="mot de passe">
+            </div>
+            <br>
+            <div class="remenber-forgot">
+                <label><input type="checkbox">se souvenir de moi</label>
+                <a href="#"> Mot de passe oublié</a>
+            </div>
+            <br>
+            <button >se connecter</button>
+            <div class="register-link">
+                <p>Pas de compte ?  <a href="#">Créer un compte</a></p>
+            </div>
+            <br>
+            <br>
+        </form>
+    </body>
+</html>
